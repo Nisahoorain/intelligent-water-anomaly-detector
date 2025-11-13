@@ -1,0 +1,63 @@
+- **True Negatives:** 744  
+- **False Positives:** 157  
+- **False Negatives:** 34  
+- **True Positives:** 127  
+
+🔹 *The model achieved strong recall (78.9%), ensuring most attack scenarios were correctly detected — a key requirement for safety-critical systems.*
+
+---
+
+## 🧩 Attack Scenario Performance
+
+| Attack Scenario | Likelihood | Impact | Recall | Support |
+|-----------------|-------------|---------|---------|----------|
+| Sensor Spoofing | High | High | 0.756 | 131 |
+| Valve Manipulation | Low | High | 0.947 | 38 |
+| Level Jump | Low | Medium | 1.000 | 4 |
+
+---
+
+## 🛠️ Tech Stack
+
+- **Languages:** Python  
+- **Libraries:** Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn  
+- **Techniques:** Supervised ML, Time-Series Analysis, Feature Engineering  
+- **Model:** Support Vector Machine (RBF Kernel)
+
+---
+
+## 📈 Visualizations
+
+- `histograms.png` – Feature distributions  
+- `corr_heatmap.png` – Correlation heatmap  
+- `attack_timeseries.png` – Detected anomalies over time  
+
+Example visualization:  
+*(Attacks marked in red)*  
+![Anomaly Visualization](visuals/attack_timeseries.png)
+
+---
+
+## 🧭 Future Improvements
+
+- Test on real CPS datasets (e.g., SWaT or WADI)  
+- Incorporate physics-informed ML models  
+- Use ensemble methods or deep learning for adaptive anomaly detection  
+- Employ cross-validation for robust performance estimation  
+
+---
+
+## 👩‍💻 Author
+
+**Nisa Hoorain**  
+AI & Backend Developer | Data Enthusiast  
+[LinkedIn](https://www.linkedin.com/in/nisahoorain/) · [Portfolio](https://nisa-hoorain-portfolio.vercel.app/)
+
+---
+
+## 📚 Summary
+
+This project demonstrates how **Machine Learning can enhance cyber-physical system security** through intelligent anomaly detection.  
+By combining **data-driven modeling** with **domain-inspired features**, it provides a practical framework for **early fault detection** in water infrastructure systems.
+
+---
